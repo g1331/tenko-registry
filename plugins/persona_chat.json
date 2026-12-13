@@ -24,6 +24,26 @@
   },
   "versions": [
     {
+      "version": "0.1.56",
+      "pin": {
+        "sha256": [
+          "5dfdad71a6d08f59e95fb5ac1324cb1d648495ce7a0213bb2a35a5649b7d3b23",
+          "c2da78d3d9288df50dbdeba98e42a55fee60ad4a55a8d498dd0583b12c2b76dd"
+        ]
+      },
+      "requires_api": "<0.5,>=0.4.1",
+      "requires_python": "<3.14,>=3.11",
+      "published_at": "2026-12-13T13:26:05Z",
+      "tested": {
+        "tenko": "4.0.0-rc54",
+        "api": "0.4.3",
+        "python": "3.12",
+        "at": "2026-12-13T13:26:42Z"
+      },
+      "valid": true,
+      "yanked": null
+    },
+    {
       "version": "0.1.55",
       "pin": {
         "sha256": [
