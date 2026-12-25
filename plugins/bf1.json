@@ -37,9 +37,9 @@
         "tenko": "4.0.0-rc54",
         "api": "0.4.3",
         "python": "3.12",
-        "at": "2026-12-24T10:40:06Z"
+        "at": "2026-12-25T10:47:20Z"
       },
-      "valid": true,
+      "valid": false,
       "yanked": null
     },
     {
@@ -57,9 +57,9 @@
         "tenko": "4.0.0-rc54",
         "api": "0.4.3",
         "python": "3.12",
-        "at": "2026-12-24T10:40:10Z"
+        "at": "2026-12-25T10:47:21Z"
       },
-      "valid": true,
+      "valid": false,
       "yanked": null
     },
     {
@@ -77,9 +77,9 @@
         "tenko": "4.0.0-rc54",
         "api": "0.4.3",
         "python": "3.12",
-        "at": "2026-12-24T10:40:14Z"
+        "at": "2026-12-25T10:47:22Z"
       },
-      "valid": true,
+      "valid": false,
       "yanked": null
     },
     {

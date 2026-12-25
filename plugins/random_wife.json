@@ -36,9 +36,9 @@
         "tenko": "4.0.0-rc54",
         "api": "0.4.3",
         "python": "3.12",
-        "at": "2026-12-24T10:40:37Z"
+        "at": "2026-12-25T10:47:30Z"
       },
-      "valid": true,
+      "valid": false,
       "yanked": null
     },
     {
@@ -56,9 +56,9 @@
         "tenko": "4.0.0-rc54",
         "api": "0.4.3",
         "python": "3.12",
-        "at": "2026-12-24T10:40:40Z"
+        "at": "2026-12-25T10:47:31Z"
       },
-      "valid": true,
+      "valid": false,
       "yanked": null
     }
   ]
