@@ -33,12 +33,12 @@
       "requires_python": "<3.14,>=3.11",
       "published_at": "2026-11-01T06:51:45Z",
       "tested": {
-        "tenko": "4.0.0-rc54",
+        "tenko": "4.0.0",
         "api": "0.4.3",
         "python": "3.12",
-        "at": "2026-12-27T10:29:57Z"
+        "at": "2026-12-28T03:03:56Z"
       },
-      "valid": false,
+      "valid": true,
       "yanked": null
     },
     {
@@ -53,12 +53,12 @@
       "requires_python": "<3.14,>=3.11",
       "published_at": "2026-11-01T06:15:35Z",
       "tested": {
-        "tenko": "4.0.0-rc54",
+        "tenko": "4.0.0",
         "api": "0.4.3",
         "python": "3.12",
-        "at": "2026-12-27T10:29:58Z"
+        "at": "2026-12-28T03:03:59Z"
       },
-      "valid": false,
+      "valid": true,
       "yanked": null
     }
   ]

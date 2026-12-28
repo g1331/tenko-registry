@@ -32,12 +32,12 @@
       "requires_python": "<3.14,>=3.11",
       "published_at": "2026-11-20T15:24:37Z",
       "tested": {
-        "tenko": "4.0.0-rc54",
+        "tenko": "4.0.0",
         "api": "0.4.3",
         "python": "3.12",
-        "at": "2026-12-27T10:29:59Z"
+        "at": "2026-12-28T03:04:01Z"
       },
-      "valid": false,
+      "valid": true,
       "yanked": null
     },
     {
@@ -52,12 +52,12 @@
       "requires_python": "<3.14,>=3.11",
       "published_at": "2026-11-20T15:08:15Z",
       "tested": {
-        "tenko": "4.0.0-rc54",
+        "tenko": "4.0.0",
         "api": "0.4.3",
         "python": "3.12",
-        "at": "2026-12-27T10:30:00Z"
+        "at": "2026-12-28T03:04:04Z"
       },
-      "valid": false,
+      "valid": true,
       "yanked": null
     },
     {
@@ -72,12 +72,12 @@
       "requires_python": "<3.14,>=3.11",
       "published_at": "2026-10-23T09:14:33Z",
       "tested": {
-        "tenko": "4.0.0-rc54",
+        "tenko": "4.0.0",
         "api": "0.4.3",
         "python": "3.12",
-        "at": "2026-12-27T10:30:01Z"
+        "at": "2026-12-28T03:04:06Z"
       },
-      "valid": false,
+      "valid": true,
       "yanked": null
     },
     {
